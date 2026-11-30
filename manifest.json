@@ -1,0 +1,15 @@
+{
+  "name": "Equilibra",
+  "short_name": "Equilibra",
+  "description": "Seu dinheiro em equilíbrio, sem culpa.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF0F5",
+  "theme_color": "#E8397D",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
